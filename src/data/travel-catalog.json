@@ -1,0 +1,644 @@
+{
+  "entries": [
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Dashashwamedh Ghat",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Kashi Vishwanath Temple corridor",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Assi Ghat",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Manikarnika Ghat (respectful viewing)",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Ramnagar Fort",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "sight",
+      "name": "Sarnath (day trip)",
+      "notes": "State: Uttar Pradesh",
+      "area": "Uttar Pradesh",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Kachori-sabzi mornings, lassi, thandai, street chaat; vegetarian-friendly; try local sweets (malaiyo in season).",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Auto-rickshaw and cycle-rickshaw in old lanes; app cabs for station/airport; walking near ghats."
+    },
+    {
+      "destination": "Varanasi",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Guesthouses and small hotels near ghats; mid-range hotels toward Cantonment."
+    },
+    {
+      "destination": "Varanasi",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Spirituality, ghats, Ganga aarti, old city walks, silk"
+    },
+    {
+      "destination": "Varanasi",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "October–March · Humid subtropical; cool dry winters · Peak Oct–Mar; hot Apr–Jun; monsoon Jul–Sep · low · High at ghats and festivals; quieter at Assi early morning. · Yes — licensed guides for Sarnath and old city; negotiate rates clearly."
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Amber Fort",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "City Palace",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Hawa Mahal",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Jantar Mantar",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Nahargarh Fort sunset",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Albert Hall Museum",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "sight",
+      "name": "Johari Bazaar",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Dal baati churma, gatte ki sabzi, kachori, lassi; rooftop restaurants in old city.",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "App cabs between monuments; auto for short hops; consider hired cab for Amber + Nahargarh same day."
+    },
+    {
+      "destination": "Jaipur",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Haveli stays, boutique hotels, chain hotels near MI Road / C-Scheme."
+    },
+    {
+      "destination": "Jaipur",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Heritage, forts, palaces, crafts, photography"
+    },
+    {
+      "destination": "Jaipur",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "November–February · Semi-arid; hot summers · Pleasant winter peak; scorching Apr–Jun · mid · Heavy at Amber and Hawa Mahal mid-day; go early for forts. · Yes — audio guides at major sites; private guides for full-day heritage tours."
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "Chinese fishing nets",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "St. Francis Church",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "Dutch Palace Mattancherry",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "Jewish Town",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "Kerala Kathakali Centre",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "sight",
+      "name": "Marine Drive (Ernakulam)",
+      "notes": "State: Kerala",
+      "area": "Kerala",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Kerala seafood, appam-stew, karimeen fry, toddy shops (where legal); strong vegetarian sadya options.",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Kochi",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Ferry between Ernakulam and Fort Kochi; autos; app cabs; walk Fort Kochi–Mattancherry cluster."
+    },
+    {
+      "destination": "Kochi",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Boutique stays in Fort Kochi, business hotels in Ernakulam."
+    },
+    {
+      "destination": "Kochi",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Coastal culture, spice trade history, Kathakali, backwaters gateway"
+    },
+    {
+      "destination": "Kochi",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "October–March · Tropical; heavy monsoon Jun–Aug · Dry pleasant peak; humid year-round · mid · Moderate; cruise days can spike near nets. · Yes — walking tours of Fort Kochi; backwater tours booked via licensed operators."
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Basilica of Bom Jesus Old Goa",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Fontainhas Latin Quarter",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Aguada Fort",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Dudhsagar (monsoon season)",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Palolem or Agonda (South)",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "sight",
+      "name": "Anjuna flea market (seasonal)",
+      "notes": "State: Goa",
+      "area": "Goa",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Fish curry rice, vindaloo, bebinca, cafés in Panaji and beach shacks (seasonal).",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Goa",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Rent scooter/bike (license + helmet); app cabs; buses along coast; avoid drunk driving."
+    },
+    {
+      "destination": "Goa",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "North: lively beach huts and resorts; South: quieter boutique stays; Panaji heritage hotels."
+    },
+    {
+      "destination": "Goa",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Beaches, Portuguese heritage, nightlife, nature"
+    },
+    {
+      "destination": "Goa",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "November–February · Tropical coastal · Peak winter; monsoon quiet Jun–Sep · mid · Very high Dec–Jan in North Goa; South generally calmer. · Yes — Old Goa heritage walks; spice plantation tours inland."
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Leh Palace",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Shanti Stupa",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Thiksey Monastery",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Hemis Monastery",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Khardung La (if open)",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Pangong Lake (permit)",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "sight",
+      "name": "Nubra Valley (permit)",
+      "notes": "State: Ladakh",
+      "area": "Ladakh",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Tibetan momos, thukpa, butter tea; limited fresh produce; stay hydrated, eat light first days.",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Leh",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Local taxis for Pangong/Nubra (permits required); rent bike only if experienced at altitude."
+    },
+    {
+      "destination": "Leh",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Guesthouses in Leh; camps at Pangong (seasonal); book acclimatization nights in Leh first."
+    },
+    {
+      "destination": "Leh",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "High altitude, monasteries, trekking, landscapes"
+    },
+    {
+      "destination": "Leh",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "May–September · Cold desert; thin air · Roads often closed winter; main season summer · mid · Peak Jul–Aug; carry warm layers even in summer nights. · Yes — mandatory for many restricted areas via registered operators; acclimatize 24–48h."
+    },
+    {
+      "destination": "Mysuru",
+      "category": "sight",
+      "name": "Mysore Palace",
+      "notes": "State: Karnataka",
+      "area": "Karnataka",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "sight",
+      "name": "Chamundi Hill",
+      "notes": "State: Karnataka",
+      "area": "Karnataka",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "sight",
+      "name": "Brindavan Gardens (evening)",
+      "notes": "State: Karnataka",
+      "area": "Karnataka",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "sight",
+      "name": "St. Philomena's Cathedral",
+      "notes": "State: Karnataka",
+      "area": "Karnataka",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "sight",
+      "name": "Devaraja Market",
+      "notes": "State: Karnataka",
+      "area": "Karnataka",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Mysore pak, dosas, thali meals; coffee strong; Devaraja Market snacks.",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Autos, city buses, app cabs; day trip to Srirangapatna by train or cab."
+    },
+    {
+      "destination": "Mysuru",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Heritage stays near palace, mid-range hotels around city center."
+    },
+    {
+      "destination": "Mysuru",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Palaces, yoga culture nearby, silk, sandalwood"
+    },
+    {
+      "destination": "Mysuru",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "October–February · Moderate; mild winter · Dussehra peak crowds Sep–Oct · low · Very high during Dussehra; lines at palace on weekends. · Yes — palace guides; audio tickets often available."
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "Ram Jhula",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "Laxman Jhula",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "Triveni Ghat aarti",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "Beatles Ashram",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "Neer Garh waterfall trek",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "sight",
+      "name": "white-water rafting (seasonal operators)",
+      "notes": "State: Uttarakhand",
+      "area": "Uttarakhand",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Many cafés (Laxman Jhula area); North Indian and international; lots of vegetarian.",
+      "cost_band": "low"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Shared jeeps, autos, walking across bridges; Dehradun Jolly Grant airport ~45km."
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Ashrams, backpacker hostels, riverside resorts upstream."
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Yoga, rafting, temples, hiking gateway to Garhwal"
+    },
+    {
+      "destination": "Rishikesh",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "September–November, February–April · Hill/river valley; monsoon heavy · Avoid peak monsoon for rafting safety · low · Weekends busy; international yoga peak seasons crowded. · Yes — rafting only with licensed outfitters; yoga retreats pre-booked."
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "City Palace",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "Lake Pichola boat ride",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "Jag Mandir",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "Saheliyon Ki Bari",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "Monsoon Palace sunset",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "sight",
+      "name": "Bagore Ki Haveli cultural show",
+      "notes": "State: Rajasthan",
+      "area": "Rajasthan",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "food",
+      "name": "Food & dining (sheet)",
+      "notes": "Laal maas (non-veg), dal baati variations, rooftop lake-view dining.",
+      "cost_band": "mid"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "transport",
+      "name": "Transport (sheet)",
+      "notes": "Autos, app cabs; boat rides on Lake Pichola (ticketed)."
+    },
+    {
+      "destination": "Udaipur",
+      "category": "stay",
+      "name": "Where to stay (sheet)",
+      "notes": "Lake-facing heritage hotels, havelis, budget guesthouses old city."
+    },
+    {
+      "destination": "Udaipur",
+      "category": "activity",
+      "name": "Interests (sheet)",
+      "notes": "Lakes, palaces, romance, crafts miniature painting"
+    },
+    {
+      "destination": "Udaipur",
+      "category": "tip",
+      "name": "Travel basics",
+      "notes": "September–March · Semi-arid; lakes moderate heat · Pleasant winter; hot Mar–Jun · mid · Peak winter evenings at palace; book boat early. · Yes — palace and old city walks; fixed-rate boat tickets at ghats."
+    }
+  ]
+}
